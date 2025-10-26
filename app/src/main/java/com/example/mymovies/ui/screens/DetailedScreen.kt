@@ -147,7 +147,7 @@ fun DetailsContent(item: MediaItem, padding: PaddingValues) {
                 )
             }
 
-            // Gradient overlay
+
             Box(
                 modifier = Modifier
                     .fillMaxSize()

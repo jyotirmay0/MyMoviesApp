@@ -1,5 +1,6 @@
 package com.example.mymovies.Reposatory
 
+import com.example.mymovies.BuildConfig
 import com.example.mymovies.models.DetailResponse
 import com.example.mymovies.models.Title
 import com.example.mymovies.network.ApiService
@@ -9,7 +10,8 @@ import io.reactivex.rxjava3.kotlin.Singles
 class MediaRepository(
     private val apiService: ApiService
 ) {
-    private val apiKey = "ponnWCo56oQEc52Bh7m7n0dLokNG1z8nxhGiPtdK" // Replace with your actual API key
+    private val apiKey = BuildConfig.API_KEY
+
 
     // Fetch both movies and TV shows simultaneously using Single.zip
     fun getMoviesAndTvShows(): Single<Pair<List<Title>, List<Title>>> {
